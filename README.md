@@ -18,8 +18,7 @@ Hi 👋, I'm Nagala Aparna!
 📂 Projects
 
 - Healthcare Alert System
-- Smart Walking Stick
-- Student Grade Calculator
+
 
 🌱 Current Goals
 
