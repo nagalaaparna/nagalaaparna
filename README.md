@@ -17,7 +17,11 @@ Hi 👋, I'm Nagala Aparna!
 
 📂 Projects
 
-- Healthcare Alert System
+🏥 Healthcare Alert System
+
+- IoT-based healthcare monitoring project.
+- Uses sensors to monitor health parameters.
+- Designed to provide alerts when abnormal readings are detected.
 
 
 🌱 Current Goals
