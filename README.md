@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi 👋, I'm Nagala Aparna!
 
-<!--
-**nagalaaparna/nagalaaparna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student | 💻 Aspiring Software Developer
 
-Here are some ideas to get you started:
+🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning Java and Python.
+- 💡 Interested in Software Development.
+- 🔍 Exploring new technologies.
+- 🎯 Building my coding skills step by step.
+
+💻 Skills
+
+- Java
+- Python
+- HTML & CSS (Learning)
+
+📂 Projects
+
+- Healthcare Alert System
+- Smart Walking Stick
+- Student Grade Calculator
+
+🌱 Current Goals
+
+- Improve programming skills.
+- Build real-world projects.
+- Learn new technologies.
+
+📫 Connect with Me
+
+- GitHub: @nagalaaparna
+
+Thanks for visiting my profile! ✨
+
